@@ -1,0 +1,62 @@
+{
+  "id": "gemini-carbon-animated",
+  "label": "Gemini · Carbon (Animated)",
+  "mode": "dark",
+  "seeds": {
+    "background": "#1B1C20",
+    "foreground": "#C6C8CE",
+    "primary": "#3D6CD4",
+    "primaryForeground": "#FFFFFF",
+    "sidebar": "#1C1D22",
+    "card": "#212329",
+    "homeGlow": "#E2C07D16",
+    "border": "#C8D0E01A",
+    "cardBorder": "#E2C07D26",
+    "success": "#53B986",
+    "warning": "#DFB864",
+    "error": "#DE6E6A",
+    "sidebarStrong": "#191A1F",
+    "cardStrong": "#262830",
+    "borderStrong": "#C8D0E02E",
+    "cardBorderStrong": "#E2C07D44",
+    "link": "#7BB0E8",
+    "codeForeground": "#D9C396"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-carbon.svg",
+      "rendering": "auto",
+      "opacity": 0.92
+    },
+    "chat": {
+      "src": "assets/chat-carbon.svg",
+      "rendering": "auto",
+      "opacity": 0.95
+    },
+    "chatColumn": {
+      "src": "assets/chatcol-carbon.svg",
+      "rendering": "auto",
+      "opacity": 0.92
+    }
+  },
+  "syntax": {
+    "comment": "#7E8391",
+    "punctuation": "#9499A6",
+    "property": "#86BFC4",
+    "deleted": "#DE7A76",
+    "inserted": "#76BD94",
+    "tag": "#D69484",
+    "constant": "#BBA0D4",
+    "number": "#D9B472",
+    "string": "#94BF8E",
+    "attrName": "#D4B57E",
+    "builtin": "#7EB0DB",
+    "operator": "#A2A7B5",
+    "variable": "#C6C8CE",
+    "attrValue": "#94BF8E",
+    "keyword": "#C895D1",
+    "function": "#7AB0E0",
+    "className": "#DBBE82",
+    "regex": "#7BC0B2"
+  }
+}

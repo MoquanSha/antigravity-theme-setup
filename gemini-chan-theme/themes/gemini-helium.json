@@ -1,0 +1,62 @@
+{
+  "id": "gemini-helium",
+  "label": "Gemini · Helium",
+  "mode": "light",
+  "seeds": {
+    "background": "#FBFCFF",
+    "foreground": "#1E2536",
+    "primary": "#3064CC",
+    "primaryForeground": "#FFFFFF",
+    "sidebar": "#E8EDF6",
+    "card": "#FFFFFF",
+    "homeGlow": "#DCE6F720",
+    "border": "#355FA81C",
+    "cardBorder": "#355FA826",
+    "success": "#1A7853",
+    "warning": "#94600B",
+    "error": "#BA384A",
+    "sidebarStrong": "#DFE6F2",
+    "cardStrong": "#FFFFFF",
+    "borderStrong": "#355FA83C",
+    "cardBorderStrong": "#355FA848",
+    "link": "#1B52BF",
+    "codeForeground": "#334A75"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-helium-static.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat-helium-static.svg",
+      "rendering": "auto",
+      "opacity": 0.95
+    },
+    "chatColumn": {
+      "src": "assets/chatcol-helium-static.svg",
+      "rendering": "auto",
+      "opacity": 0.92
+    }
+  },
+  "syntax": {
+    "comment": "#5F6B82",
+    "punctuation": "#4F5A70",
+    "property": "#1E5F6E",
+    "deleted": "#B33648",
+    "inserted": "#1E7350",
+    "tag": "#963C52",
+    "constant": "#694194",
+    "number": "#8E5114",
+    "string": "#216E4A",
+    "attrName": "#78511C",
+    "builtin": "#23588F",
+    "operator": "#4C576E",
+    "variable": "#202738",
+    "attrValue": "#216E4A",
+    "keyword": "#783A87",
+    "function": "#1E54A3",
+    "className": "#805218",
+    "regex": "#1C6B66"
+  }
+}

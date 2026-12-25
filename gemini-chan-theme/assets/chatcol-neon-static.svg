@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <radialGradient id="n-glow" cx="50%" cy="100%" r="56%" fx="50%" fy="98%">
+      <stop offset="0%" stop-color="#EB7C8E" stop-opacity="0.16"/>
+      <stop offset="48%" stop-color="#B89CF5" stop-opacity="0.065"/>
+      <stop offset="100%" stop-color="#191B24" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+<!-- Soft bottom composer aura (static, bubbles removed) -->
+  <ellipse class="breathe" cx="450" cy="860" rx="430" ry="125" fill="url(#n-glow)"/>
+
+</svg>

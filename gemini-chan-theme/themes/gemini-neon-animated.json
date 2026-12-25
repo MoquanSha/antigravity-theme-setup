@@ -1,0 +1,62 @@
+{
+  "id": "gemini-neon-animated",
+  "label": "Gemini · Neon (Animated)",
+  "mode": "dark",
+  "seeds": {
+    "background": "#1A1C25",
+    "foreground": "#C6C8D2",
+    "primary": "#B84967",
+    "primaryForeground": "#FFFFFF",
+    "sidebar": "#1B1D27",
+    "card": "#202330",
+    "homeGlow": "#EB7C8E18",
+    "border": "#B89CF51C",
+    "cardBorder": "#EB7C8E2A",
+    "success": "#56BD8E",
+    "warning": "#E6B966",
+    "error": "#E86F7D",
+    "sidebarStrong": "#181A23",
+    "cardStrong": "#262938",
+    "borderStrong": "#B89CF533",
+    "cardBorderStrong": "#EB7C8E4C",
+    "link": "#82B4EB",
+    "codeForeground": "#E0B0BA"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-neon.svg",
+      "rendering": "auto",
+      "opacity": 0.92
+    },
+    "chat": {
+      "src": "assets/chat-neon.svg",
+      "rendering": "auto",
+      "opacity": 0.95
+    },
+    "chatColumn": {
+      "src": "assets/chatcol-neon.svg",
+      "rendering": "auto",
+      "opacity": 0.92
+    }
+  },
+  "syntax": {
+    "comment": "#7F8396",
+    "punctuation": "#969AAB",
+    "property": "#86C2C4",
+    "deleted": "#E37C88",
+    "inserted": "#78C299",
+    "tag": "#DE929C",
+    "constant": "#C2A1DE",
+    "number": "#DEB573",
+    "string": "#94C294",
+    "attrName": "#D6B580",
+    "builtin": "#80B2DE",
+    "operator": "#A3A7B8",
+    "variable": "#C6C8D2",
+    "attrValue": "#94C294",
+    "keyword": "#D694B8",
+    "function": "#80B2E3",
+    "className": "#DEC085",
+    "regex": "#7DC2B5"
+  }
+}
